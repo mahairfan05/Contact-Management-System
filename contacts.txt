@@ -1,0 +1,5 @@
+1,maha,0333,,,2025-05-12,
+2,sania,0300,,,2025-05-12,
+3,naveera,0332,naveera@gmail.com,23-b DHA,2002-02-02,friends
+4,ALI,0455,,,2025-05-12,
+5,ZUMAR,0307265768798,XXJTRDCH,,,
